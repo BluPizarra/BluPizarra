@@ -31,9 +31,12 @@ I am a 2nd Year BS Information Technology student based in Metro Manila, Philipp
 [![React](https://img.shields.io/badge/React-404258?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-474E68?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-50577A?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTML5](https://img.shields.io/badge/HTML5-6B728E?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-404258?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Node.js](https://img.shields.io/badge/Node.js-474E68?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-6B728E?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-404258?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![Sass](https://img.shields.io/badge/Sass-474E68?style=for-the-badge&logo=sass&logoColor=white)](https://sass-lang.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-50577A?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-6B728E?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Node.js](https://img.shields.io/badge/Node.js-404258?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
 ### Databases and Backend Systems
 [![MySQL](https://img.shields.io/badge/MySQL-404258?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
@@ -49,6 +52,24 @@ I am a 2nd Year BS Information Technology student based in Metro Manila, Philipp
 [![GitHub](https://img.shields.io/badge/GitHub-474E68?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 [![Figma](https://img.shields.io/badge/Figma-50577A?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/)
 [![VS Code](https://img.shields.io/badge/Visual_Studio_Code-6B728E?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+
+---
+
+## Featured Projects
+
+### Web and Frontend
+- [PersonalProfile-MOBPROG](https://github.com/BluPizarra/PersonalProfile-MOBPROG) — Personal academic and developer portfolio built with React 19, Vite, Tailwind CSS, and Sass.
+- [Shadecoded-Bootstrap](https://github.com/BluPizarra/Shadecoded-Bootstrap) — Cross-brand foundation shade intelligence system built with Bootstrap 5.3.
+- [Blu-Travel-and-Nightlife-Journal](https://github.com/BluPizarra/Blu-Travel-and-Nightlife-Journal) — Philippine travel and nightlife journal web application.
+
+### Embedded Systems and Hardware
+- [DC-MOTOR-SPEED-CONTROL](https://github.com/BluPizarra/DC-MOTOR-SPEED-CONTROL) — Arduino potentiometer-controlled DC motor speed controller using PWM and an L293D H-bridge driver.
+- [DHT11-LCD-MONITOR](https://github.com/BluPizarra/DHT11-LCD-MONITOR) — Arduino DHT11 temperature and humidity monitor with min/max Celsius tracking on a 16x2 I2C LCD.
+- [PHOTORESISTOR](https://github.com/BluPizarra/PHOTORESISTOR) & [LED-DIMMER](https://github.com/BluPizarra/LED-DIMMER) — Analog sensor and PWM LED control projects.
+
+### Software and Algorithms
+- [DASTRUC-Travel-Route-Planner](https://github.com/BluPizarra/DASTRUC-Travel-Route-Planner) — Travel route planner using Dijkstra's Algorithm and graph data structures in Python.
+- [WasteNotApp](https://github.com/BluPizarra/WasteNotApp) — Food inventory and expiry tracker built in Java.
 
 ---
 
