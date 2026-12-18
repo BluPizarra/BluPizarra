@@ -26,7 +26,7 @@ I am a 2nd Year BS Information Technology student based in Metro Manila, Philipp
 
 ---
 
-## Technical Toolbelt
+## Tech Stack
 
 ### Frontend and Web Architecture
 [![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
