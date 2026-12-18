@@ -15,17 +15,6 @@
 
 ---
 
-## About Me
-
-I am a 2nd Year BS Information Technology student based in Metro Manila, Philippines. I build React and vanilla JavaScript interfaces, server-rendered PHP web applications backed by MySQL, graph-based Python utilities, and Arduino hardware circuits.
-
-- Institution: Asia Pacific College (APC), School of Computing and Information Technologies
-- Degree: Bachelor of Science in Information Technology (BS IT)
-- Core Focus: Frontend Development, Server-Side PHP & MySQL, Algorithmic Analysis, Embedded Systems, and UI/UX Design
-- Location: Metro Manila, Philippines
-
----
-
 ## Tech Stack
 
 ### Frontend and Web Architecture
